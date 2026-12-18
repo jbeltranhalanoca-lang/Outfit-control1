@@ -1,4 +1,20 @@
-# OUTFIT CONTROL — Sistema Web de Ventas e Inventario de prenda
+# 🏫 INSTITUTO DE EDUCACIÓN SUPERIOR TECNOLÓGICO PÚBLICO SANTA LUCÍA
+
+##  **PROYECTO: OUTFIT CONTROL**
+
+### **SISTEMA WEB DE VENTAS DE ROPA OUTFIT CONTROL**
+
+## 📚 DATOS ACADÉMICOS
+
+**Estudiante:** Jaime Javier Beltran Halanoca
+
+**Docente:** Rene Choqquetinco Mamani
+
+**Semestre:** IV – Único
+
+**Año:** 2026
+
+# OUTFIT CONTROL — Sistema Web de Ventas de prenda
 
 Aplicación web desarrollada en **PHP**, **MySQL (PDO)**, **JavaScript** y **Bootstrap 5** para gestionar el catálogo de prendas y calzado, el control de inventario por tallas y colores, los usuarios por rol y el punto de venta (carrito de compras, cálculo automático de IGV y registro de pagos en efectivo, tarjeta, Plin y Yape).
 
